@@ -1,0 +1,18 @@
+[project]
+name = "clitick"
+version = "0.1.0"
+description = "CLI tool for TickTick"
+authors = [{ name = "Gregory Fonseca" }]
+requires-python = ">=3.12"
+
+dependencies = ["typer", "pydantic", "requests", "python-dotenv", "pytest", "rich", "pyticktick"]
+
+[project.scripts]
+tt = "clitick.cli.main:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
